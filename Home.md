@@ -25,3 +25,9 @@ These pages provide the official documentation for the M-LED (Multi-sectoral Lat
 3. Click 'Run'
 
 4. Wait (depending on your machine's processing speed this might take up to some hours)
+
+## (Potential) links to supply-side electrification and nexus models
+Soft-links with electricity access models have been so far tested with the [KTH's OnSSET](http://www.onsset.org/) and [JRC's PVGIS](https://ec.europa.eu/jrc/en/pvgis). 
+
+Forthcoming applications intend to link the MLED platform with the [IIASA's NEST tool](https://github.com/iiasa/NEST). 
+
