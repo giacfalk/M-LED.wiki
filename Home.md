@@ -22,7 +22,7 @@ These pages provide the official documentation for the M-LED (Multi-sectoral Lat
 ## Operating the platform
 1. Open QGIS and start the Python Console from the top menu (Plugins -> Python Console).
 
-2. Navigate to the path where the cloned repository is located and open the 'wrapper.py' file.
+2. Navigate to the path where the cloned repository is located and open the `.\wrapper.py` file.
 
 3. Click 'Run'
 
