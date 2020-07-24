@@ -1,10 +1,27 @@
 ## Welcome to the M-LED wiki 
+These pages provide support for the customisation parameters and assumptions for the sectoral electricity demand characterisation. The platform has been developed and tested in a Windows 10 environment.
 
-These pages provide support for the customisation parameters and assumptions for the sectoral electricity demand characterisation.
+## Setting up the environment
+1. Clone the MLED repository and extract it in a custom location.
 
+2. Download the MLED_database.zip file from the M-LED Zenodo repository [https://zenodo.org/...] and unzip it to a path on your local machine. **Ensure to unzip the database in a location where there are several gigabytes of space available, otherwise the process will file. This space will not be occupied permanently, but is required for the data processing to succeed.** The folder contains data for replicating the Kenya country study, as well as an 'data_sources.txt' instructions file to support for retrieving data for other countries' data.
+
+3. The M-LED platform requires PyQGIS (Python + QGIS algorithm toolbox) and R. A handy automatic wizard batch file ("installdependencies.cmd") is included in the root of the M-LED repository. The file ensures that the software requirements are met on the local machine, and if they are not, it prompts the user to automatically download and install the required software and libraries. The batch will prompt the user for the path where you unzipped the MLED_database. **NB: this step is only necessary when setting up the environment for the first time.**
+
+## Understanding and customising the platform 
 * [Parameters](https://github.com/giacfalk/M-LED/wiki/Parameters)
 * [Residential demand](https://github.com/giacfalk/M-LED/wiki/Residential-demand)
-* Services (schools and healthcare) demand
-* Irrigation demand
-* Crop processing demand
-* Productive demand
+* [Services (schools and healthcare) demand](https://github.com/giacfalk/M-LED/wiki/Services-(schools-and-healthcare)-demand)
+* [Irrigation and water pumping demand](https://github.com/giacfalk/M-LED/wiki/Irrigation-and-water-pumping-demand)
+* [Crop processing demand](https://github.com/giacfalk/M-LED/wiki/Crop-processing-demand)
+* [Productive and commercial demand](https://github.com/giacfalk/M-LED/wiki/Productive-and-commercial-demand)
+* [Nexus economic analysis](https://github.com/giacfalk/M-LED/wiki/Nexus-economic-analysis)
+
+## Operating the platform
+1. Open QGIS and start the Python Console from the top menu (Plugins -> Python Console).
+
+2. Navigate to the path where the cloned repository is located and open the 'wrapper.py' file.
+
+3. Click 'Run'
+
+4. Wait (depending on your machine's processing speed this might take up to some hours)
