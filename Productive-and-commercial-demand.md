@@ -1,1 +1,11 @@
-Productive and commercial demand
+## Productive and commercial energy markup definition
+
+
+
+## Seasonality definition
+
+
+
+## Demand to clusters parsing
+
+
