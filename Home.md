@@ -1,5 +1,5 @@
 ## Welcome to the M-LED wiki 
-These pages provide support for the customisation parameters and assumptions for the sectoral electricity demand characterisation. The platform has been developed and tested in a Windows 10 environment.
+These pages provide the official documentation for the M-LED (Multi-sectoral Latent Electricity Demand) platform. Information about the customisation parameters and assumptions for the sectoral electricity demand characterisation is presented here. The platform has been developed and tested in a Windows 10 environment.
 
 ## Setting up the environment
 1. Clone the MLED repository and extract it in a custom location.
