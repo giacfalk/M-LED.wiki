@@ -1,5 +1,19 @@
 To estimate services demand in a flexible way, the M-LED framework characterises education and healthcare facilities separately on an appliance ownership and use patter level. 
 
+## Facilities data
+The M-LED framework is designed to take as input data for service facilities point vector data (e.g. shapefiles or georeferenced csv files). In the baseline implementation the following files are considered:
+
+`primaryschools = QgsVectorLayer(health_edu_folder + 'Kenya_Open_Data_Initiative_KODI_Primary_Schools.shp',"","ogr")`
+`healthcarefacilities = QgsVectorLayer(processed_folder + 'health_facilities_in_kenya.shp',"","ogr")`
+
+To change social services input files, it is necessary to:
+
+1. Retrieve vector data;
+2. Change the input path in the abovementioned data lines;
+3. Change the field names accordingly in the facilities classification. 
+
+In particular, the default field names are: `['pupils_1', 'pupils_2', 'pupils_3', 'pupils_4', 'pupils_5'] `for the count of pupils at each facility and `['beds_1', 'beds_2', 'beds_3', 'beds_4', 'beds_5'] `for the count of bed facilities, where numbers identify the tier of belonging of the facility;
+
 ## Loads generation
 We construct archetypical types (five for healthcare facilities and one for the representative school) by electrical appliance ownership and use patterns. These are summarised in the `.\ramp` folder under the `Services.xlsx` spreadsheet file. The file reports - for each facility type - the appliances owned and 11 parameters that define both the appliance and the user behaviour (ownership, number of appliances per user, appliance power, number of daily functioning windows, windows start and end times, percentage of variability of windows start and end times, daily functioning time, percentual of random variability of daily functioning time, minimum time the appliance is kept on after switch-on event, percentage of occasional use, weekend or weekday use). 
 
@@ -35,11 +49,3 @@ In the baseline implementation of the M-LED framework on the Kenyan country-stud
 ## Densification of facilities to cope with growing needs
 To understand the process of facilities densification to meet certain targets (e.g. hospital beds per 1,000 local inhabitants) refer to the pre-print:
 Falchetta, G., Hammad, A.T., Shayegh S. Planning universal accessibility to public healthcare in sub-Saharan Africa by 2030 (currently under review, for details contact giacomo.falchetta@feem.it)
-
-
-
-
-
-
-
-
