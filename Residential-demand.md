@@ -1,5 +1,9 @@
 To estimate household demand in a flexible way, the M-LED framework is designed to ensure a large degree of heterogeneity in residential power demand. 
 
+## Population data
+The M-LED framework is designed to take as input data for residential data a raster file (.tif) of the population without electricity access at each pixel. In general, this type of layer can be generated starting from a gridded population layer (e.g. the [High Resolution Settlement Layer](https://data.humdata.org/dataset/highresolutionpopulationdensitymaps) or the [WorldPop layers](https://www.worldpop.org/)) and translating it into a population without electricity access based on the [Falchetta et al. (2019) methodology](https://www.nature.com/articles/s41597-019-0122-6). To support this step the handy `.\noaccesspopulation.py` script has been prepared, which however require the user to obtain a Google Earth Engine account ([here](https://earthengine.google.com/new_signup/)) and configure the local machine in advance using the `.\eengcapability.py` script. Note that the user is also required to [manually upload the population raster of interest to the Google Earth Engine asset folder](https://developers.google.com/earth-engine/asset_manager) and edit the corresponding file path in the `.\noaccesspopulation.py` script before running it. 
+
+
 ## Loads generation
 We construct 5x2 = 10 archetypical types (five in urban areas, and five in rural settlements) of households by electrical appliance ownership and use patterns.
 
