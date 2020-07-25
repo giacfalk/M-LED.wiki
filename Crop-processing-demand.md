@@ -11,4 +11,4 @@ A standard load curve functional form is assumed for crop processing facilities 
 
 where each number expresses the share of total daily crop processing electricity consumption at each of the 24 hours of the day. 
 
-The absolute load values of the curve are adjusted on a monthly-based based on the crop-specific harvesting season at each cluster, which are reported in the '.\MLED_database\input_folder\crops_cfs_ndays_months.xlsx' spreadsheet. These are derived from the [FAO crop calendar](http://www.fao.org/agriculture/seed/cropcalendar), which is a useful reference for potential edits to adapt the database to other settings. 
+The absolute load values of the curve are adjusted on a monthly-based based on the crop-specific harvesting season at each cluster, which are reported in the `.\MLED_database\input_folder\crops_cfs_ndays_months.xlsx `spreadsheet. These are derived from the [FAO crop calendar](http://www.fao.org/agriculture/seed/cropcalendar), which is a useful reference for potential edits to adapt the database to other settings. 
