@@ -13,8 +13,8 @@ These pages provide the official documentation for the M-LED (Multi-sectoral Lat
 ## Understanding and customising the platform 
 * [Parameters](https://github.com/giacfalk/M-LED/wiki/Parameters)
 * [Input data](https://github.com/giacfalk/M-LED/wiki/Input-data)
-* [Electrification estimation](https://github.com/giacfalk/M-LED/wiki/Electrification)
-* [Population clustering](https://github.com/giacfalk/M-LED/wiki/Clustering)
+* [Electrification estimation](https://github.com/giacfalk/M-LED/wiki/Electrification-estimation)
+* [Population clustering](https://github.com/giacfalk/M-LED/wiki/Population-clustering)
 * [Residential demand](https://github.com/giacfalk/M-LED/wiki/Residential-demand)
 * [Services (schools and healthcare) demand](https://github.com/giacfalk/M-LED/wiki/Services-(schools-and-healthcare)-demand)
 * [Irrigation and water pumping demand](https://github.com/giacfalk/M-LED/wiki/Irrigation-and-water-pumping-demand)
