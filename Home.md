@@ -23,16 +23,11 @@ These pages provide the official documentation for the M-LED (Multi-sectoral Lat
 * [Nexus economic analysis](https://github.com/giacfalk/M-LED/wiki/Nexus-economic-analysis)
 
 ## Operating the platform
-1. Open the MLED_hourly.R in RStudio (R 3.5+)
+1. Open the MLED_hourly.R in RStudio (R 3.6+)
 
-2. Navigate to the path where the cloned repository is located and open the `.\wrapper.py` file.
+3. Open the manual_parameters.R file and set the correct file path for where you have extracted the M-LED database input data and define other local parameters
 
-3. Open the manual_parameters.R file and set the correct file path for where you have extracted the M-LED database input data
-
-4. Run the whole script or its individual modules
+3. Run the whole script or source its individual modules
 
 ## (Potential) links to supply-side electrification and nexus models
 Soft-links with electricity access models have been so far tested with the [KTH's OnSSET](http://www.onsset.org/) and [JRC's PVGIS](https://ec.europa.eu/jrc/en/pvgis). 
-
-Forthcoming applications intend to link the MLED platform with the [IIASA's NEST tool](https://github.com/iiasa/NEST). 
-
